@@ -1,3 +1,19 @@
+## getting started
+
+* docker compose up for postgres container
+* uv sync
+* uv run fastapi devs
+
+
+- current goals
+* current system up and running
+* reorgize folder structure
+* create data model
+        * SQLAlchemy
+        * Alembic
+* look into local postgres
+
+
 ## Project to work on using fast api backend to use conrolled vocabularies and structured data with domain knowlege i am more familar with so can focus on deepening/refreshing programming knowlege across many areass
 
 

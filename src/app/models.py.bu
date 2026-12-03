@@ -1,0 +1,40 @@
+from sqlalchemy import String
+from sqlalchemy.orm import Mapped, mapped_column
+
+from app.database import Base
+
+
+class Verb(Base):
+    __tablename__ = "verbs_db"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    english: Mapped[str] = mapped_column(String(100), nullable=False)
+    spanish: Mapped[str] = mapped_column(String(100), nullable=False)
+
+
+
+# from enum import Enum
+# from pydantic import BaseModel
+
+
+# class Tense(str, Enum):
+#     PRESENT = "present"
+#     PRETERITE = "preterite"
+#     IMPERFECT = "imperfect"
+#     FUTURE = "future"
+
+
+# class Person(str, Enum):
+#     FIRST_SINGULAR = "first_singular"
+#     SECOND_SINGULAR = "second_singular"
+#     THIRD_SINGULAR = "third_singular"
+#     FIRST_PLURAL = "first_plural"
+#     SECOND_PLURAL = "second_plural"
+#     THIRD_PLURAL = "third_plural"
+
+
+# class ConjugationExercise(BaseModel):
+#     verb: str
+#     tense: Tense
+#     person: Person
+#     correct_answer: str
