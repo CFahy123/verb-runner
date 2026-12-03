@@ -1,0 +1,61 @@
+## Project to work on using fast api backend to use conrolled vocabularies and structured data with domain knowlege i am more familar with so can focus on deepening/refreshing programming knowlege across many areass
+
+
+## Verb Conjugation Practice App
+
+
+# What will the application do?
+
+* Allow users to practice conjugating verbs by completing excercises
+
+
+Need to establish standardized categories for grammatical concepts
+
+Tenses
+
+| ID       | Controlled Term | Description     |
+|----------|-----------------|-----------------|
+| 1        | present         | Present         |
+| 2        | preterite       | Simple Past     |
+| 3        | imperfect       | Imperfect Past  |
+| 4        | future          | Future          |
+| 5        | conditional     | Conditonal      |
+
+
+
+Grammatical Persons
+
+| ID       | Controlled Term | Spanish Example |
+|----------|-----------------|-----------------|
+| 1        | first_singular  | yo              |
+| 2        | second_singular | tú              |
+| 3        | third_singular  | él/ella         |
+| 4        | first_plural    | nosostros       |
+| 5        | second_plural   | vosotros        |
+| 6        | third_plural    | ellos/ellas     |
+
+Verb categories
+    Regular
+    Irregular
+    Reflexive
+    Stem-changing
+
+
+example data
+
+{
+  "language": "es",
+  "verb": "hablar",
+  "tense": "present",
+  "mood": "indicative",
+  "conjugations": {
+    "first_singular": "hablo",
+    "second_singular": "hablas",
+    "third_singular": "habla",
+    "first_plural": "hablamos",
+    "second_plural": "habláis",
+    "third_plural": "hablan"
+  }
+}
+
+
