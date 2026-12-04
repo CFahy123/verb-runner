@@ -1,4 +1,4 @@
-docker exec -it 9f06a6159ce4 psql -U postgres -d verbs_db
+
 
 .PHONY: help up down restart logs ps db-shell db-reset \
         migrate migration downgrade history current \

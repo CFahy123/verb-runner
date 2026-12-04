@@ -11,7 +11,11 @@
 * create data model
         * SQLAlchemy
         * Alembic
+* make sure you are also thinking about controlled vocabulary
 * look into local postgres
+* update files and readme with next steps
+* upload verbs(celery)
+    *
 
 
 ## Project to work on using fast api backend to use conrolled vocabularies and structured data with domain knowlege i am more familar with so can focus on deepening/refreshing programming knowlege across many areass

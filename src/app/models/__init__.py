@@ -1,4 +1,19 @@
-from app.models.lingustic.languages import Language
-from app.models.lingustic.verbs import Verb
+from src.app.models.lingustic import (
+    Conjugation,
+    GrammaticalNumber,
+    Language,
+    Mood,
+    Person,
+    Tense,
+    Verb,
+)
 
-__all__ = ["Language", "Verb"]
+__all__ = [
+    "Conjugation",
+    "GrammaticalNumber",
+    "Language",
+    "Mood",
+    "Person",
+    "Tense",
+    "Verb",
+]
