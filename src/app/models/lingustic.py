@@ -4,6 +4,9 @@ from sqlalchemy import (
     String,
     UniqueConstraint,
 )
+from sqlalchemy import (
+    Enum as SAEnum,
+)
 from sqlalchemy.orm import (
     Mapped,
     mapped_column,
@@ -11,6 +14,12 @@ from sqlalchemy.orm import (
 )
 
 from src.app.database import Base
+from src.app.models.enums import (
+    LinguisticPersonTypeEnum,
+    LingusticMoodEnum,
+    LingusticPersonNameEnum,
+    LingusticTenseEnum,
+)
 
 
 class Language(Base):
@@ -62,11 +71,26 @@ class Mood(Base):
 
     id: Mapped[int] = mapped_column(primary_key=True)
     name: Mapped[str] = mapped_column(String(100))
-    code: Mapped[str] = mapped_column(String(30), unique=True)
+    code: Mapped[LingusticMoodEnum] = mapped_column(
+        SAEnum(
+        LingusticMoodEnum,
+        values_callable=lambda enum: [e.value for e in enum]
+    ),
+    nullable=False,
+    unique=True
+    )
 
 
 class Tense(Base):
     __tablename__ = "tenses"
+    __table_args__ = (
+    UniqueConstraint(
+        "language_id",
+        "mood_id",
+        "code",
+        name="uq_tense_language_mood_code",
+    ),
+)
 
     id: Mapped[int] = mapped_column(primary_key=True)
     language_id: Mapped[int] = mapped_column(
@@ -76,8 +100,16 @@ class Tense(Base):
         ForeignKey("moods.id")
     )
 
-    name: Mapped[str] = mapped_column(String(100))
-    code: Mapped[str] = mapped_column(String(50))
+    #name: Mapped[str] = mapped_column(String(100))
+    name: Mapped[str] = mapped_column(String(50))
+    code: Mapped[LingusticTenseEnum] = mapped_column(
+        SAEnum(
+        LingusticTenseEnum,
+        values_callable=lambda enum: [e.value for e in enum]
+    ),
+    nullable=False
+    )
+
 
     mood: Mapped[Mood] = relationship()
     conjugations: Mapped[list[Conjugation]] = relationship(
@@ -86,19 +118,35 @@ class Tense(Base):
 
 
 class Person(Base):
-    __tablename__ = "persons"
+    __tablename__ = "grammatical_persons"
 
     id: Mapped[int] = mapped_column(primary_key=True)
-    name: Mapped[str] = mapped_column(String(50))
-    code: Mapped[str] = mapped_column(String(20))
+    name: Mapped[str] = mapped_column(String(20))
+    code: Mapped[LingusticPersonNameEnum] = mapped_column(
+        SAEnum(
+        LingusticPersonNameEnum,
+        values_callable=lambda enum: [e.value for e in enum]
+    ),
+    nullable=False
+    )
+
 
 
 class GrammaticalNumber(Base):
     __tablename__ = "grammatical_numbers"
 
     id: Mapped[int] = mapped_column(primary_key=True)
-    name: Mapped[str] = mapped_column(String(50))
-    code: Mapped[str] = mapped_column(String(20))
+    #name: Mapped[str] = mapped_column(String(50))
+    #name: LinguisticPersonTypeEnum
+    name: Mapped[str] = mapped_column(String(20))
+    code: Mapped[LinguisticPersonTypeEnum] = mapped_column(
+        SAEnum(
+        LinguisticPersonTypeEnum,
+        values_callable=lambda enum: [e.value for e in enum]
+    ),
+    nullable=False
+    )
+
 
 
 class Conjugation(Base):
@@ -123,7 +171,7 @@ class Conjugation(Base):
         ForeignKey("tenses.id")
     )
     person_id: Mapped[int] = mapped_column(
-        ForeignKey("persons.id")
+        ForeignKey("grammatical_persons.id")
     )
     number_id: Mapped[int] = mapped_column(
         ForeignKey("grammatical_numbers.id")

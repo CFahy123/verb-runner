@@ -1,8 +1,21 @@
 ## getting started
 
+
 * docker compose up for postgres container
 * uv sync
 * uv run fastapi devs
+
+## Purpose is to practice many topics i worked with this year:
+
+  async
+  Exception Handling
+  Data Modeling
+  Controlled Vocabularies
+  Docker
+  Fast API
+  Testing
+  JS, React, Next
+  celery
 
 
 - current goals
@@ -11,11 +24,27 @@
 * create data model
         * SQLAlchemy
         * Alembic
+        * Intial database seed
 * make sure you are also thinking about controlled vocabulary
 * look into local postgres
 * update files and readme with next steps
 * upload verbs(celery)
     *
+
+
+! Need some seed data
+
+
+! Need some endpoints
+
+| Endpoint       | Purpose |
+|----------|-----------------|
+| GET /languages       | first_singular  |
+| GET /verbs        | List available verbs |
+| GET /tenses        | List available tenses  |
+| GET /exercises/random        | Generate a random exercise   |
+| POST /exercises/check        | Check a learner's answer   |
+| GET /users/progress        | 	Retrieve learning progress   |
 
 
 ## Project to work on using fast api backend to use conrolled vocabularies and structured data with domain knowlege i am more familar with so can focus on deepening/refreshing programming knowlege across many areass
