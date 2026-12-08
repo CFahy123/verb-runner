@@ -27,8 +27,18 @@ TENSES = {
             "mood": "indicative",
         },
         {
+            "name": "Conditional",
+            "code": LingusticTenseEnum.CONDITIONAL,
+            "mood": "indicative",
+        },
+        {
             "name": "Present",
             "code": LingusticTenseEnum.PRESENT,
+            "mood": "subjunctive",
+        },
+        {
+            "name": "Imperfect",
+            "code": LingusticTenseEnum.IMPERFECT,
             "mood": "subjunctive",
         },
     ],

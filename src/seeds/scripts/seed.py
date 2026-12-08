@@ -24,5 +24,17 @@ def seed_database():
             raise
 
 
+
+def seed_conjugations_only():
+    with SessionLocal() as db:
+        try:
+            seed_conjugations(db)
+            db.commit()
+            print("Conjugations successfully seeded!")
+
+        except Exception:
+            db.rollback()
+            raise
+
 if __name__ == "__main__":
-    seed_database()
+    seed_conjugations_only()

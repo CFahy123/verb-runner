@@ -1,5 +1,6 @@
 SELECT
     v.infinitive,
+    m.name as mood,
     t.name AS tense,
     p.name AS person,
     n.name AS grammatical_number,
@@ -8,6 +9,7 @@ FROM
     conjugations c
     JOIN verbs v ON c.verb_id = v.id
     JOIN tenses t ON c.tense_id = t.id
+    JOIN moods m on t.mood_id = m.id
     JOIN grammatical_persons p ON c.person_id = p.id
     JOIN grammatical_numbers n ON c.number_id = n.id
 ORDER BY v.infinitive, p.id, n.id;
