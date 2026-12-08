@@ -6,7 +6,9 @@ class LingusticTenseEnum(str, Enum):
     PRETERITE = "preterite"
     IMPERFECT = "imperfect"
     FUTURE = "future"
-
+    CONDITIONAL = "conditional"
+    PRESENT_SUBJUNCTIVE = "present_subjunctive"
+    IMPERFECT_SUBJUNCTIVE = "imperfect_subjunctive"
 
 class LingusticPersonNameEnum(str, Enum):
     FIRST = "first_person"
