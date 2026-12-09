@@ -1,7 +1,10 @@
 from fastapi import FastAPI, HTTPException
 
+#from .api.v1 import routes
+from .api.main import api_router
+from .core.config import settings
 from .database import DbSession
-from .models import Language, Verb
+from .models import Verb
 from .schema import VerbCreate, VerbResponse
 
 app = FastAPI()
@@ -57,12 +60,4 @@ def delete(verb_id: int, db: DbSession):
      return {"message": f"Removed {verb_id}"}
 
 
-@app.get("languages")
-def get_languages(db: DbSession):
-    languages= db.query(Language).all()
-    if languages is None:
-        raise HTTPException(
-            status_code=404,
-            message="no language found"
-        )
-    return {"languages data"}
+app.include_router(api_router, prefix=settings.API_V1_STR)
