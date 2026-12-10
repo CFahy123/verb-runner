@@ -1,0 +1,112 @@
+
+{
+  "language": "es",
+  "infinitive": "tener",
+  "translation": "to have",
+  "conjugation_group": "er",
+  "is_reflexive": false,
+  "conjugations": {
+    "indicative": {
+      "present": {
+        "first_person": {
+          "singular": {"form": "tengo", "is_irregular": true},
+          "plural": {"form": "tenemos", "is_irregular": false}
+        },
+        "second_person": {
+          "singular": {"form": "tienes", "is_irregular": true},
+          "plural": {"form": "tenéis", "is_irregular": false}
+        },
+        "third_person": {
+          "singular": {"form": "tiene", "is_irregular": true},
+          "plural": {"form": "tienen", "is_irregular": true}
+        }
+      },
+      "preterite": {
+        "first_person": {
+          "singular": {"form": "tuve", "is_irregular": true},
+          "plural": {"form": "tuvimos", "is_irregular": true}
+        },
+        "second_person": {
+          "singular": {"form": "tuviste", "is_irregular": true},
+          "plural": {"form": "tuvisteis", "is_irregular": true}
+        },
+        "third_person": {
+          "singular": {"form": "tuvo", "is_irregular": true},
+          "plural": {"form": "tuvieron", "is_irregular": true}
+        }
+      },
+      "imperfect": {
+        "first_person": {
+          "singular": {"form": "tenía", "is_irregular": false},
+          "plural": {"form": "teníamos", "is_irregular": false}
+        },
+        "second_person": {
+          "singular": {"form": "tenías", "is_irregular": false},
+          "plural": {"form": "teníais", "is_irregular": false}
+        },
+        "third_person": {
+          "singular": {"form": "tenía", "is_irregular": false},
+          "plural": {"form": "tenían", "is_irregular": false}
+        }
+      },
+      "future": {
+        "first_person": {
+          "singular": {"form": "tendré", "is_irregular": true},
+          "plural": {"form": "tendremos", "is_irregular": true}
+        },
+        "second_person": {
+          "singular": {"form": "tendrás", "is_irregular": true},
+          "plural": {"form": "tendréis", "is_irregular": true}
+        },
+        "third_person": {
+          "singular": {"form": "tendrá", "is_irregular": true},
+          "plural": {"form": "tendrán", "is_irregular": true}
+        }
+      },
+      "conditional": {
+        "first_person": {
+          "singular": {"form": "tendría", "is_irregular": true},
+          "plural": {"form": "tendríamos", "is_irregular": true}
+        },
+        "second_person": {
+          "singular": {"form": "tendrías", "is_irregular": true},
+          "plural": {"form": "tendríais", "is_irregular": true}
+        },
+        "third_person": {
+          "singular": {"form": "tendría", "is_irregular": true},
+          "plural": {"form": "tendrían", "is_irregular": true}
+        }
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "first_person": {
+          "singular": {"form": "tenga", "is_irregular": true},
+          "plural": {"form": "tengamos", "is_irregular": true}
+        },
+        "second_person": {
+          "singular": {"form": "tengas", "is_irregular": true},
+          "plural": {"form": "tengáis", "is_irregular": true}
+        },
+        "third_person": {
+          "singular": {"form": "tenga", "is_irregular": true},
+          "plural": {"form": "tengan", "is_irregular": true}
+        }
+      },
+      "imperfect": {
+        "first_person": {
+          "singular": {"form": "tuviera", "is_irregular": true},
+          "plural": {"form": "tuviéramos", "is_irregular": true}
+        },
+        "second_person": {
+          "singular": {"form": "tuvieras", "is_irregular": true},
+          "plural": {"form": "tuvierais", "is_irregular": true}
+        },
+        "third_person": {
+          "singular": {"form": "tuviera", "is_irregular": true},
+          "plural": {"form": "tuvieran", "is_irregular": true}
+        }
+      }
+    }
+  }
+}

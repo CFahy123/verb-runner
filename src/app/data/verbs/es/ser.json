@@ -1,0 +1,112 @@
+
+{
+  "language": "es",
+  "infinitive": "ser",
+  "translation": "to be",
+  "conjugation_group": "er",
+  "is_reflexive": false,
+  "conjugations": {
+    "indicative": {
+      "present": {
+        "first_person": {
+          "singular": {"form": "soy", "is_irregular": true},
+          "plural": {"form": "somos", "is_irregular": true}
+        },
+        "second_person": {
+          "singular": {"form": "eres", "is_irregular": true},
+          "plural": {"form": "sois", "is_irregular": true}
+        },
+        "third_person": {
+          "singular": {"form": "es", "is_irregular": true},
+          "plural": {"form": "son", "is_irregular": true}
+        }
+      },
+      "preterite": {
+        "first_person": {
+          "singular": {"form": "fui", "is_irregular": true},
+          "plural": {"form": "fuimos", "is_irregular": true}
+        },
+        "second_person": {
+          "singular": {"form": "fuiste", "is_irregular": true},
+          "plural": {"form": "fuisteis", "is_irregular": true}
+        },
+        "third_person": {
+          "singular": {"form": "fue", "is_irregular": true},
+          "plural": {"form": "fueron", "is_irregular": true}
+        }
+      },
+      "imperfect": {
+        "first_person": {
+          "singular": {"form": "era", "is_irregular": true},
+          "plural": {"form": "éramos", "is_irregular": true}
+        },
+        "second_person": {
+          "singular": {"form": "eras", "is_irregular": true},
+          "plural": {"form": "erais", "is_irregular": true}
+        },
+        "third_person": {
+          "singular": {"form": "era", "is_irregular": true},
+          "plural": {"form": "eran", "is_irregular": true}
+        }
+      },
+      "future": {
+        "first_person": {
+          "singular": {"form": "seré", "is_irregular": false},
+          "plural": {"form": "seremos", "is_irregular": false}
+        },
+        "second_person": {
+          "singular": {"form": "serás", "is_irregular": false},
+          "plural": {"form": "seréis", "is_irregular": false}
+        },
+        "third_person": {
+          "singular": {"form": "será", "is_irregular": false},
+          "plural": {"form": "serán", "is_irregular": false}
+        }
+      },
+      "conditional": {
+        "first_person": {
+          "singular": {"form": "sería", "is_irregular": false},
+          "plural": {"form": "seríamos", "is_irregular": false}
+        },
+        "second_person": {
+          "singular": {"form": "serías", "is_irregular": false},
+          "plural": {"form": "seríais", "is_irregular": false}
+        },
+        "third_person": {
+          "singular": {"form": "sería", "is_irregular": false},
+          "plural": {"form": "serían", "is_irregular": false}
+        }
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "first_person": {
+          "singular": {"form": "sea", "is_irregular": true},
+          "plural": {"form": "seamos", "is_irregular": true}
+        },
+        "second_person": {
+          "singular": {"form": "seas", "is_irregular": true},
+          "plural": {"form": "seáis", "is_irregular": true}
+        },
+        "third_person": {
+          "singular": {"form": "sea", "is_irregular": true},
+          "plural": {"form": "sean", "is_irregular": true}
+        }
+      },
+      "imperfect": {
+        "first_person": {
+          "singular": {"form": "fuera", "is_irregular": true},
+          "plural": {"form": "fuéramos", "is_irregular": true}
+        },
+        "second_person": {
+          "singular": {"form": "fueras", "is_irregular": true},
+          "plural": {"form": "fuerais", "is_irregular": true}
+        },
+        "third_person": {
+          "singular": {"form": "fuera", "is_irregular": true},
+          "plural": {"form": "fueran", "is_irregular": true}
+        }
+      }
+    }
+  }
+}

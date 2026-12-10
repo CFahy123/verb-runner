@@ -1,0 +1,238 @@
+
+{
+  "language": "es",
+  "infinitive": "hablar",
+  "translation": "to speak",
+  "conjugation_group": "ar",
+  "is_reflexive": false,
+  "conjugations": {
+    "indicative": {
+      "present": {
+        "first_person": {
+          "singular": {
+            "form": "hablo",
+            "is_irregular": false
+          },
+          "plural": {
+            "form": "hablamos",
+            "is_irregular": false
+          }
+        },
+        "second_person": {
+          "singular": {
+            "form": "hablas",
+            "is_irregular": false
+          },
+          "plural": {
+            "form": "habláis",
+            "is_irregular": false
+          }
+        },
+        "third_person": {
+          "singular": {
+            "form": "habla",
+            "is_irregular": false
+          },
+          "plural": {
+            "form": "hablan",
+            "is_irregular": false
+          }
+        }
+      },
+      "preterite": {
+        "first_person": {
+          "singular": {
+            "form": "hablé",
+            "is_irregular": false
+          },
+          "plural": {
+            "form": "hablamos",
+            "is_irregular": false
+          }
+        },
+        "second_person": {
+          "singular": {
+            "form": "hablaste",
+            "is_irregular": false
+          },
+          "plural": {
+            "form": "hablasteis",
+            "is_irregular": false
+          }
+        },
+        "third_person": {
+          "singular": {
+            "form": "habló",
+            "is_irregular": false
+          },
+          "plural": {
+            "form": "hablaron",
+            "is_irregular": false
+          }
+        }
+      },
+      "imperfect": {
+        "first_person": {
+          "singular": {
+            "form": "hablaba",
+            "is_irregular": false
+          },
+          "plural": {
+            "form": "hablábamos",
+            "is_irregular": false
+          }
+        },
+        "second_person": {
+          "singular": {
+            "form": "hablabas",
+            "is_irregular": false
+          },
+          "plural": {
+            "form": "hablabais",
+            "is_irregular": false
+          }
+        },
+        "third_person": {
+          "singular": {
+            "form": "hablaba",
+            "is_irregular": false
+          },
+          "plural": {
+            "form": "hablaban",
+            "is_irregular": false
+          }
+        }
+      },
+      "future": {
+        "first_person": {
+          "singular": {
+            "form": "hablaré",
+            "is_irregular": false
+          },
+          "plural": {
+            "form": "hablaremos",
+            "is_irregular": false
+          }
+        },
+        "second_person": {
+          "singular": {
+            "form": "hablarás",
+            "is_irregular": false
+          },
+          "plural": {
+            "form": "hablaréis",
+            "is_irregular": false
+          }
+        },
+        "third_person": {
+          "singular": {
+            "form": "hablará",
+            "is_irregular": false
+          },
+          "plural": {
+            "form": "hablarán",
+            "is_irregular": false
+          }
+        }
+      },
+      "conditional": {
+        "first_person": {
+          "singular": {
+            "form": "hablaría",
+            "is_irregular": false
+          },
+          "plural": {
+            "form": "hablaríamos",
+            "is_irregular": false
+          }
+        },
+        "second_person": {
+          "singular": {
+            "form": "hablarías",
+            "is_irregular": false
+          },
+          "plural": {
+            "form": "hablaríais",
+            "is_irregular": false
+          }
+        },
+        "third_person": {
+          "singular": {
+            "form": "hablaría",
+            "is_irregular": false
+          },
+          "plural": {
+            "form": "hablarían",
+            "is_irregular": false
+          }
+        }
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "first_person": {
+          "singular": {
+            "form": "hable",
+            "is_irregular": false
+          },
+          "plural": {
+            "form": "hablemos",
+            "is_irregular": false
+          }
+        },
+        "second_person": {
+          "singular": {
+            "form": "hables",
+            "is_irregular": false
+          },
+          "plural": {
+            "form": "habléis",
+            "is_irregular": false
+          }
+        },
+        "third_person": {
+          "singular": {
+            "form": "hable",
+            "is_irregular": false
+          },
+          "plural": {
+            "form": "hablen",
+            "is_irregular": false
+          }
+        }
+      },
+      "imperfect": {
+        "first_person": {
+          "singular": {
+            "form": "hablara",
+            "is_irregular": false
+          },
+          "plural": {
+            "form": "habláramos",
+            "is_irregular": false
+          }
+        },
+        "second_person": {
+          "singular": {
+            "form": "hablaras",
+            "is_irregular": false
+          },
+          "plural": {
+            "form": "hablarais",
+            "is_irregular": false
+          }
+        },
+        "third_person": {
+          "singular": {
+            "form": "hablara",
+            "is_irregular": false
+          },
+          "plural": {
+            "form": "hablaran",
+            "is_irregular": false
+          }
+        }
+      }
+    }
+  }
+}

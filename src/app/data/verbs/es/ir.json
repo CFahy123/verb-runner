@@ -1,0 +1,112 @@
+
+{
+  "language": "es",
+  "infinitive": "ir",
+  "translation": "to go",
+  "conjugation_group": "ir",
+  "is_reflexive": false,
+  "conjugations": {
+    "indicative": {
+      "present": {
+        "first_person": {
+          "singular": {"form": "voy", "is_irregular": true},
+          "plural": {"form": "vamos", "is_irregular": true}
+        },
+        "second_person": {
+          "singular": {"form": "vas", "is_irregular": true},
+          "plural": {"form": "vais", "is_irregular": true}
+        },
+        "third_person": {
+          "singular": {"form": "va", "is_irregular": true},
+          "plural": {"form": "van", "is_irregular": true}
+        }
+      },
+      "preterite": {
+        "first_person": {
+          "singular": {"form": "fui", "is_irregular": true},
+          "plural": {"form": "fuimos", "is_irregular": true}
+        },
+        "second_person": {
+          "singular": {"form": "fuiste", "is_irregular": true},
+          "plural": {"form": "fuisteis", "is_irregular": true}
+        },
+        "third_person": {
+          "singular": {"form": "fue", "is_irregular": true},
+          "plural": {"form": "fueron", "is_irregular": true}
+        }
+      },
+      "imperfect": {
+        "first_person": {
+          "singular": {"form": "iba", "is_irregular": true},
+          "plural": {"form": "íbamos", "is_irregular": true}
+        },
+        "second_person": {
+          "singular": {"form": "ibas", "is_irregular": true},
+          "plural": {"form": "ibais", "is_irregular": true}
+        },
+        "third_person": {
+          "singular": {"form": "iba", "is_irregular": true},
+          "plural": {"form": "iban", "is_irregular": true}
+        }
+      },
+      "future": {
+        "first_person": {
+          "singular": {"form": "iré", "is_irregular": false},
+          "plural": {"form": "iremos", "is_irregular": false}
+        },
+        "second_person": {
+          "singular": {"form": "irás", "is_irregular": false},
+          "plural": {"form": "iréis", "is_irregular": false}
+        },
+        "third_person": {
+          "singular": {"form": "irá", "is_irregular": false},
+          "plural": {"form": "irán", "is_irregular": false}
+        }
+      },
+      "conditional": {
+        "first_person": {
+          "singular": {"form": "iría", "is_irregular": false},
+          "plural": {"form": "iríamos", "is_irregular": false}
+        },
+        "second_person": {
+          "singular": {"form": "irías", "is_irregular": false},
+          "plural": {"form": "iríais", "is_irregular": false}
+        },
+        "third_person": {
+          "singular": {"form": "iría", "is_irregular": false},
+          "plural": {"form": "irían", "is_irregular": false}
+        }
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "first_person": {
+          "singular": {"form": "vaya", "is_irregular": true},
+          "plural": {"form": "vayamos", "is_irregular": true}
+        },
+        "second_person": {
+          "singular": {"form": "vayas", "is_irregular": true},
+          "plural": {"form": "vayáis", "is_irregular": true}
+        },
+        "third_person": {
+          "singular": {"form": "vaya", "is_irregular": true},
+          "plural": {"form": "vayan", "is_irregular": true}
+        }
+      },
+      "imperfect": {
+        "first_person": {
+          "singular": {"form": "fuera", "is_irregular": true},
+          "plural": {"form": "fuéramos", "is_irregular": true}
+        },
+        "second_person": {
+          "singular": {"form": "fueras", "is_irregular": true},
+          "plural": {"form": "fuerais", "is_irregular": true}
+        },
+        "third_person": {
+          "singular": {"form": "fuera", "is_irregular": true},
+          "plural": {"form": "fueran", "is_irregular": true}
+        }
+      }
+    }
+  }
+}

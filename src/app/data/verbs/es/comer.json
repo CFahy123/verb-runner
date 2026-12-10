@@ -1,0 +1,112 @@
+
+{
+  "language": "es",
+  "infinitive": "comer",
+  "translation": "to eat",
+  "conjugation_group": "er",
+  "is_reflexive": false,
+  "conjugations": {
+    "indicative": {
+      "present": {
+        "first_person": {
+          "singular": {"form": "como", "is_irregular": false},
+          "plural": {"form": "comemos", "is_irregular": false}
+        },
+        "second_person": {
+          "singular": {"form": "comes", "is_irregular": false},
+          "plural": {"form": "coméis", "is_irregular": false}
+        },
+        "third_person": {
+          "singular": {"form": "come", "is_irregular": false},
+          "plural": {"form": "comen", "is_irregular": false}
+        }
+      },
+      "preterite": {
+        "first_person": {
+          "singular": {"form": "comí", "is_irregular": false},
+          "plural": {"form": "comimos", "is_irregular": false}
+        },
+        "second_person": {
+          "singular": {"form": "comiste", "is_irregular": false},
+          "plural": {"form": "comisteis", "is_irregular": false}
+        },
+        "third_person": {
+          "singular": {"form": "comió", "is_irregular": false},
+          "plural": {"form": "comieron", "is_irregular": false}
+        }
+      },
+      "imperfect": {
+        "first_person": {
+          "singular": {"form": "comía", "is_irregular": false},
+          "plural": {"form": "comíamos", "is_irregular": false}
+        },
+        "second_person": {
+          "singular": {"form": "comías", "is_irregular": false},
+          "plural": {"form": "comíais", "is_irregular": false}
+        },
+        "third_person": {
+          "singular": {"form": "comía", "is_irregular": false},
+          "plural": {"form": "comían", "is_irregular": false}
+        }
+      },
+      "future": {
+        "first_person": {
+          "singular": {"form": "comeré", "is_irregular": false},
+          "plural": {"form": "comeremos", "is_irregular": false}
+        },
+        "second_person": {
+          "singular": {"form": "comerás", "is_irregular": false},
+          "plural": {"form": "comeréis", "is_irregular": false}
+        },
+        "third_person": {
+          "singular": {"form": "comerá", "is_irregular": false},
+          "plural": {"form": "comerán", "is_irregular": false}
+        }
+      },
+      "conditional": {
+        "first_person": {
+          "singular": {"form": "comería", "is_irregular": false},
+          "plural": {"form": "comeríamos", "is_irregular": false}
+        },
+        "second_person": {
+          "singular": {"form": "comerías", "is_irregular": false},
+          "plural": {"form": "comeríais", "is_irregular": false}
+        },
+        "third_person": {
+          "singular": {"form": "comería", "is_irregular": false},
+          "plural": {"form": "comerían", "is_irregular": false}
+        }
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "first_person": {
+          "singular": {"form": "coma", "is_irregular": false},
+          "plural": {"form": "comamos", "is_irregular": false}
+        },
+        "second_person": {
+          "singular": {"form": "comas", "is_irregular": false},
+          "plural": {"form": "comáis", "is_irregular": false}
+        },
+        "third_person": {
+          "singular": {"form": "coma", "is_irregular": false},
+          "plural": {"form": "coman", "is_irregular": false}
+        }
+      },
+      "imperfect": {
+        "first_person": {
+          "singular": {"form": "comiera", "is_irregular": false},
+          "plural": {"form": "comiéramos", "is_irregular": false}
+        },
+        "second_person": {
+          "singular": {"form": "comieras", "is_irregular": false},
+          "plural": {"form": "comierais", "is_irregular": false}
+        },
+        "third_person": {
+          "singular": {"form": "comiera", "is_irregular": false},
+          "plural": {"form": "comieran", "is_irregular": false}
+        }
+      }
+    }
+  }
+}
