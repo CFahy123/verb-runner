@@ -1,7 +1,7 @@
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
-from src.app.models.lingustic import Language, Verb
+from app.models.lingustic import Language, Verb
 
 VERBS = {
     "es": [

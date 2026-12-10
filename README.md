@@ -19,6 +19,18 @@
 
 
 - current goals
+
+* endpoints for moods and conjugations
+* remove old endpoints
+* file folder cleanup
+* ? is the response data fitting for a frontend
+* ? should i make conjugations take a str and verb instead of id
+
+
+
+* manual ingestion process
+* celery process
+
 * current system up and running
 * reorgize folder structure
 * create data model

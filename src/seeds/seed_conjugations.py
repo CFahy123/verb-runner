@@ -11,25 +11,6 @@ from src.app.models.lingustic import (
     Verb,
 )
 
-# CONJUGATIONS = {
-#     "hablar": {
-#         "present": {
-#             "first_person": {
-#                 "singular": "hablo",
-#                 "plural": "hablamos",
-#             },
-#             "second_person": {
-#                 "singular": "hablas",
-#                 "plural": "habláis",
-#             },
-#             "third_person": {
-#                 "singular": "habla",
-#                 "plural": "hablan",
-#             },
-#         },
-#     },
-# }
-
 CONJUGATIONS = {
     "hablar": {
         "indicative": {

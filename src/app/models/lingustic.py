@@ -13,8 +13,8 @@ from sqlalchemy.orm import (
     relationship,
 )
 
-from src.app.database import Base
-from src.app.models.enums import (
+from app.database import Base
+from app.models.enums import (
     LinguisticPersonTypeEnum,
     LingusticMoodEnum,
     LingusticPersonNameEnum,

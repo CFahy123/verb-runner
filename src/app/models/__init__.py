@@ -1,4 +1,4 @@
-from src.app.models.lingustic import (
+from app.models.lingustic import (
     Conjugation,
     GrammaticalNumber,
     Language,
