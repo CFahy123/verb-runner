@@ -1,0 +1,112 @@
+
+{
+  "language": "es",
+  "infinitive": "vivir",
+  "translation": "to live",
+  "conjugation_group": "ir",
+  "is_reflexive": false,
+  "conjugations": {
+    "indicative": {
+      "present": {
+        "first_person": {
+          "singular": {"form": "vivo", "is_irregular": false},
+          "plural": {"form": "vivimos", "is_irregular": false}
+        },
+        "second_person": {
+          "singular": {"form": "vives", "is_irregular": false},
+          "plural": {"form": "vivís", "is_irregular": false}
+        },
+        "third_person": {
+          "singular": {"form": "vive", "is_irregular": false},
+          "plural": {"form": "viven", "is_irregular": false}
+        }
+      },
+      "preterite": {
+        "first_person": {
+          "singular": {"form": "viví", "is_irregular": false},
+          "plural": {"form": "vivimos", "is_irregular": false}
+        },
+        "second_person": {
+          "singular": {"form": "viviste", "is_irregular": false},
+          "plural": {"form": "vivisteis", "is_irregular": false}
+        },
+        "third_person": {
+          "singular": {"form": "vivió", "is_irregular": false},
+          "plural": {"form": "vivieron", "is_irregular": false}
+        }
+      },
+      "imperfect": {
+        "first_person": {
+          "singular": {"form": "vivía", "is_irregular": false},
+          "plural": {"form": "vivíamos", "is_irregular": false}
+        },
+        "second_person": {
+          "singular": {"form": "vivías", "is_irregular": false},
+          "plural": {"form": "vivíais", "is_irregular": false}
+        },
+        "third_person": {
+          "singular": {"form": "vivía", "is_irregular": false},
+          "plural": {"form": "vivían", "is_irregular": false}
+        }
+      },
+      "future": {
+        "first_person": {
+          "singular": {"form": "viviré", "is_irregular": false},
+          "plural": {"form": "viviremos", "is_irregular": false}
+        },
+        "second_person": {
+          "singular": {"form": "vivirás", "is_irregular": false},
+          "plural": {"form": "viviréis", "is_irregular": false}
+        },
+        "third_person": {
+          "singular": {"form": "vivirá", "is_irregular": false},
+          "plural": {"form": "vivirán", "is_irregular": false}
+        }
+      },
+      "conditional": {
+        "first_person": {
+          "singular": {"form": "viviría", "is_irregular": false},
+          "plural": {"form": "viviríamos", "is_irregular": false}
+        },
+        "second_person": {
+          "singular": {"form": "vivirías", "is_irregular": false},
+          "plural": {"form": "viviríais", "is_irregular": false}
+        },
+        "third_person": {
+          "singular": {"form": "viviría", "is_irregular": false},
+          "plural": {"form": "vivirían", "is_irregular": false}
+        }
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "first_person": {
+          "singular": {"form": "viva", "is_irregular": false},
+          "plural": {"form": "vivamos", "is_irregular": false}
+        },
+        "second_person": {
+          "singular": {"form": "vivas", "is_irregular": false},
+          "plural": {"form": "viváis", "is_irregular": false}
+        },
+        "third_person": {
+          "singular": {"form": "viva", "is_irregular": false},
+          "plural": {"form": "vivan", "is_irregular": false}
+        }
+      },
+      "imperfect": {
+        "first_person": {
+          "singular": {"form": "viviera", "is_irregular": false},
+          "plural": {"form": "viviéramos", "is_irregular": false}
+        },
+        "second_person": {
+          "singular": {"form": "vivieras", "is_irregular": false},
+          "plural": {"form": "vivierais", "is_irregular": false}
+        },
+        "third_person": {
+          "singular": {"form": "viviera", "is_irregular": false},
+          "plural": {"form": "vivieran", "is_irregular": false}
+        }
+      }
+    }
+  }
+}

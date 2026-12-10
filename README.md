@@ -25,6 +25,7 @@
 * file folder cleanup
 * ? is the response data fitting for a frontend
 * ? should i make conjugations take a str and verb instead of id
+* output for conjugations doesnt look like how i want
 
 
 
