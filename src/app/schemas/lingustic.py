@@ -109,6 +109,6 @@ class ConjugationResponse(ConjugationBase):
     model_config = {"from_attributes": True}
 
 
-class ConjugationUpdate(BaseModel):
-    conjugated_form: str | None = None
-    is_irregular: bool | None = None
+# class ConjugationUpdate(BaseModel):
+#     conjugated_form: str | None = None
+#     is_irregular: bool | None = None
